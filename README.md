@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Dominik</h1>
 <h3 align="center">A full stack developer from Hungary</h3>
 
-- 🔭 I’m currently working on [Ecommerce-Platform](https://github.com/D0M1N1Kx/Ecommerce-Platform)
+- 🔭 I’m currently working on [Ecommerce-Platform](https://github.com/D0M1N1Kx/Ecommerce-Platform) and [Rycloon](https://rycloon.com)
 
 - 🌱 I’m currently learning **ASP NET Core and Blazor**
 
