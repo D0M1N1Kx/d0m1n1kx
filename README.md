@@ -51,9 +51,10 @@ Current focus:
 - **Embedded / hardware programming** (ESP32, Arduino)
 
 Active & notable projects:
-- **`tsk-cli`**: C++ CLI project built to learn and practice C++
+- **[tsk-cli](https://github.com/D0M1N1Kx/tsk-cli)**: C++ CLI project built to learn and practice C++
 - **[Ecommerce-Platform](https://github.com/d0m1n1kx/Ecommerce-Platform)**: Online store built with **C#**: functional **ASP.NET Core** backend (almost completed), with an unfinished **Blazor** frontend
 - **[Rycloon](https://rycloon.com)**: Worked on this project for **6 months**, primarily as a **backend developer** (no longer involved in the project)
+- **[CrewlyAPI](https://github.com/ZenithFactory/CrewlyAPI)**: The backend API build for Rycloon
 
 ---
 
