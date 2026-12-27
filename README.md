@@ -1,40 +1,65 @@
-<h1 align="center">Hi 👋, I'm Dominik</h1>
-<h3 align="center">A full stack developer from Hungary</h3>
+<div align="center">
+  <h1>D0M1N1Kx</h1>
+  <p><strong>C# / .NET backend · C & C++ · Linux & systems</strong></p>
+</div>
 
-- 🔭 I’m currently working on [Ecommerce-Platform](https://github.com/D0M1N1Kx/Ecommerce-Platform) and [Rycloon](https://rycloon.com)
+---
 
-- 🌱 I’m currently learning **ASP NET Core and Blazor**
+### `01` / who am i?
 
-- 👨‍💻 All of my projects are available at [https://dominik-milkovics.vercel.app/](https://dominik-milkovics.vercel.app/)
+Hungarian developer from **Subotica, Serbia**, 18 years old. Studying Information Technologies (Electrical Technician track) at **Ivan Sarić Technical School**, self-taught programmer for ~2 years.
 
-- 📫 How to reach me **milkovicsd32@gmail.com**
+Interested in **ASP.NET Core** backend work, and recently getting into **low-level programming**, **embedded programming**, **systems programming**, and **graphics programming**.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.leetcode.com/d0m1n1k" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="d0m1n1k" height="30" width="40" /></a>
-</p>
+- Portfolio: **[dominik-milkovics.vercel.app](https://dominik-milkovics.vercel.app/)**
+- Contact: **milkovics.dominik08@gmail.com**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-  <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a>
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-  <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-  <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>
-</p>
+---
 
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=D0M1N1Kx&hide_title=true&show_icons=true&include_all_commits=true&theme=github_dark)](https://github-stats-extended.vercel.app/api?username=D0M1N1Kx&hide_title=true&show_icons=true&include_all_commits=true&theme=github_dark)
-  
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=D0M1N1Kx&langs_count=3&theme=github_dark)](https://github-stats-extended.vercel.app/api/top-langs?username=D0M1N1Kx&langs_count=3&theme=github_dark)
+### `02` / tech stack & tools
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white)
+
+- **Backend:** C#, ASP.NET Core
+- **Frontend & Mobile:** Blazor, React / TypeScript (web), Flutter / Dart (mobile - partly present in older/repo code)
+- **Desktop & Workflow:** Fedora 45, Niri, Waybar, **Neovim** (primary editor), VSCodium (secondary)
+- **Ops & Tooling:** Docker, Jenkins, ClickUp
+
+---
+
+### `03` / focus & projects
+
+Current focus:
+- Leveling up in modern **C++**
+- **Graphics programming** (and the math behind it)
+- **Embedded / hardware programming** (ESP32, Arduino)
+
+Active & notable projects:
+- **`tsk-cli`**: C++ CLI project built to learn and practice C++
+- **[Ecommerce-Platform](https://github.com/d0m1n1kx/Ecommerce-Platform)**: Online store built with **C#**: functional **ASP.NET Core** backend (almost completed), with an unfinished **Blazor** frontend
+- **[Rycloon](https://rycloon.com)**: Worked on this project for **6 months**, primarily as a **backend developer** (no longer involved in the project)
+
+---
+
+### `04` / github stats
+
+<div align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=D0M1N1Kx&hide_title=true&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=D0M1N1Kx&langs_count=3&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+</div>
