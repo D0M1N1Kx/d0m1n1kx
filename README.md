@@ -68,3 +68,17 @@ Active & notable projects:
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=D0M1N1Kx&hide_title=true&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=D0M1N1Kx&langs_count=3&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
 </div>
+
+---
+
+### `05` / hardware playground
+
+| System | Hardware / OS |
+| :--- | :--- |
+| **Laptop (Dev)** | ThinkPad T480s |
+| **Laptop CPU / GPU** | Intel Core i5-8350U / Intel UHD 620 |
+| **Laptop RAM** | 20 GB |
+| **Laptop Environment** | Fedora 45 · `niri` (Wayland) · `kitty` · `zsh` |
+| **Desktop (Gaming)** | Ryzen 5 5600X · RX 5700 XT · 32 GB DDR4 |
+| **Desktop OS** | Fedora KDE / Windows 11 (dual boot) |
+| **Home Server** | Lenovo ThinkCentre M720s (8th gen i5, 8 GB RAM) · Ubuntu Server · Nginx |
