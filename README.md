@@ -55,6 +55,10 @@ Active & notable projects:
 - **[Ecommerce-Platform](https://github.com/d0m1n1kx/Ecommerce-Platform)**: Online store built with **C#**: functional **ASP.NET Core** backend (almost completed), with an unfinished **Blazor** frontend
 - **[Rycloon](https://rycloon.com)**: Worked on this project for **6 months**, primarily as a **backend developer** (no longer involved in the project)
 - **[CrewlyAPI](https://github.com/ZenithFactory/CrewlyAPI)**: The backend API build for Rycloon
+- **[RouteXY](https://github.com/D0M1N1Kx/SwiftRoute)**: ASP.NET Core backend for a courier/delivery service (backend completed, frontend skipped)
+- **[Zenith-Shortener](https://github.com/D0M1N1Kx/Zenith-Shortener)**: Lightweight URL shortener
+- **[AnonymChat](https://github.com/D0M1N1Kx/AnonymChat)**: Room-based anonymous chat app built with **Flutter / Dart** and **NestJs**
+- **[Vehicle-Cost-Tracker](https://github.com/D0M1N1Kx/Vehicle-Cost-Tracker)**: Offline **Flutter / Dart** app to track personal vehicle expenses
 
 ---
 
